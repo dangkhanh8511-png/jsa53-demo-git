@@ -1,0 +1,141 @@
+.item{
+    background:green;
+    border:5px solid black ;
+    font-size: 30px;
+    padding:20px;
+    text-align: center;
+}
+/* .container {
+    display: grid;
+    grid-template-columns: auto auto;
+    background: black;
+    padding: 15px;
+    border-radius: 20px;
+} */
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    /* grid-column-gap: 10px;
+    grid-row-gap: 40px; */
+    gap:10px;
+    background: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* .item1,.item6,.item8 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+} */
+.item1, .item2 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+}
+.item {
+    background: white;
+    border: 1px solid black;
+    font-size: 30px;
+    padding: 20px;
+    text-align: center;
+}
+
+.item1{
+    background: yellow;
+    grid-row-start: 1;
+    grid-row-end: 4;
+}
+.item2{
+    background: red;
+    grid-row-start: 1;
+    grid-row-end: 4;
+    grid-column-start: 2;
+    grid-column-end: 4;
+}
+
+.item3{
+    grid-row-start: 1;
+    grid-row-end: 3;
+    grid-column-start: 4;
+    grid-column-end: 7;
+}
+
+.item6{
+    grid-row-start: 3;
+    grid-row-end: 4;
+    grid-column-start: 4;
+    grid-column-end: 7;
+}
+
+.item7{
+    background: yellow;
+}
+.item8{
+    grid-row-start: 4;
+    grid-row-end: 7;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.item9{
+    background: red;
+    grid-row-start: 4;
+    grid-row-end: 6;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+.item10{
+    grid-row-start: 4;
+    grid-row-end: 5;
+    grid-column-start: 5;
+    grid-column-end: 8;
+}
+.item11{
+    background: red;
+    grid-row-start: 5;
+    grid-row-end: 7;
+    grid-column-start: 5;
+    grid-column-end: 8;
+}
+.item12{
+    grid-row-start: 6;
+    grid-row-end: 8;
+    grid-column-start: 3;
+    grid-column-end: 5;
+}
+
+.item13{
+    background: yellow;
+    grid-row-start: 7;
+    grid-row-end: 8;
+    grid-column-start: 1;
+    grid-column-end: 3;
+}
+
+.item14{
+    grid-row-start: 7;
+    grid-row-end: 8;
+    grid-column-start: 5;
+    grid-column-end: 8;
+}
+
+.container {
+    display: grid;  
+    grid-template-columns: 100px 100px 100px 100px 100px 100px 100px;
+    /* grid-column-gap: 10px;
+    grid-row-gap: 40px; */
+    /* gap: 10px; */
+    background: black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* .item1,.item6,.item8 {
+    grid-column-start: 1;
+    grid-column-end: 3;
+} */
+
+/* .item1, .item2 {
+    grid-row-start: 1;
+    grid-row-end: 3;
+} */
+
